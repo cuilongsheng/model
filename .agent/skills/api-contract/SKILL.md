@@ -1,3 +1,9 @@
+---
+name: api-contract
+description: Use when any API route, request, response, DTO, validation, auth, header, cookie, upload/download, import/export, or API documentation changes.
+type: skill
+---
+
 # API Contract Skill
 
 ## Goal

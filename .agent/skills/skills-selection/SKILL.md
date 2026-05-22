@@ -1,3 +1,9 @@
+---
+name: skills-selection
+description: Use after bootstrap or stack changes to recommend enabled, optional, pending, and disabled skills for the current project.
+type: skill
+---
+
 # Skills Selection Skill
 
 ## Goal
@@ -40,7 +46,7 @@
 
 ## Output
 
-在 bootstrap 报告中输出：
+更新或建议更新 `.agent/skills/ALLOWLIST.md`，并在 bootstrap 报告中输出：
 
 - Enabled skills。
 - Pending skills。

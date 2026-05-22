@@ -1,3 +1,9 @@
+---
+name: git
+description: Use for /commit, /pr, branch work, staging, commits, pushes, pull requests, diffs, or git-related review context.
+type: skill
+---
+
 # Git Skill
 
 ## Goal
@@ -14,6 +20,7 @@
 
 读取：
 
+- `.agent/rules/git.md`
 - `.agent/commands/commit.md` 或 `.agent/commands/pr.md`
 - git status、diff、log。
 - 验证结果或最终报告。

@@ -10,7 +10,17 @@
 - 不改变权限边界。
 - 不引入新的业务规则。
 
-涉及 API 的小改动仍可使用本 workflow，但必须同步 API 文档。
+## <HARD-GATE> 自动升级
+
+出现以下任一情况，必须升级到 `.agent/workflows/spec-driven.md`：
+
+- API 契约变化。
+- 权限、鉴权、数据隔离变化。
+- 数据库 Schema、迁移、数据模型变化。
+- 新增或修改稳定业务规则。
+- 影响多个模块或调用方。
+
+仅文档、类型、调用方同步类的小 API 修正可继续 small-change，但必须调用 `api-contract` 并通过 `final-check`。
 
 ## 启动加载
 
@@ -27,6 +37,7 @@
 - 业务规则：`.agent/context/business.md` 和相关 `.agent/context/modules/*`
 - 跑测试：`.agent/skills/test/SKILL.md`
 - lint/build/typecheck：`.agent/skills/lint-build/SKILL.md`
+- 收尾门禁：`.agent/skills/final-check/SKILL.md`
 
 ## 流程
 
@@ -36,7 +47,8 @@
 4. 做最小 diff。
 5. 按需更新 API 文档和业务知识库。
 6. 运行最小验证。
-7. 汇报改动、验证、未跑命令的原因。
+7. 调用 final-check；若未通过，结果标记为 `BLOCKED`。
+8. 汇报改动、验证、未跑命令的原因。
 
 ## 验证
 

@@ -1,3 +1,9 @@
+---
+name: ci-debug
+description: Use when CI checks, GitHub Actions, GitLab CI, Jenkins, PR checks, or pipeline logs fail and need diagnosis.
+type: skill
+---
+
 # CI Debug Skill
 
 ## Goal

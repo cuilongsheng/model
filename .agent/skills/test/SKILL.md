@@ -1,3 +1,9 @@
+---
+name: test
+description: Use when choosing or running unit, integration, e2e, regression, or local reproduction tests after code changes or CI failures.
+type: skill
+---
+
 # Test Skill
 
 ## Goal

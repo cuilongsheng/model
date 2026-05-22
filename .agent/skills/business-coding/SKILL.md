@@ -1,3 +1,9 @@
+---
+name: business-coding
+description: Use when implementing business logic, pages, components, services, API clients, permissions, data isolation, states, enums, or dictionaries.
+type: skill
+---
+
 # Business Coding Skill
 
 ## Goal

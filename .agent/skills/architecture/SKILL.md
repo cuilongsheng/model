@@ -1,3 +1,9 @@
+---
+name: architecture
+description: Use when designing project architecture, module boundaries, data flow, API layers, state management, or stack-specific code organization.
+type: skill
+---
+
 # Architecture Skill
 
 ## Goal

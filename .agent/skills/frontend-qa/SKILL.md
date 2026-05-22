@@ -1,3 +1,9 @@
+---
+name: frontend-qa
+description: Use when browser verification, screenshots, UI interaction, responsive layout, form behavior, permissions visibility, or frontend API integration must be checked.
+type: skill
+---
+
 # Frontend QA Skill
 
 ## Goal

@@ -1,3 +1,9 @@
+---
+name: bootstrap
+description: Use for /bootstrap commands that scan a project, initialize harness rules, refresh project context, or onboard a new project.
+type: skill
+---
+
 # Bootstrap Skill
 
 ## Goal
@@ -38,13 +44,24 @@
 ## Workflow
 
 1. 识别 bootstrap 模式和参数。
-2. 扫描 README、docs、manifest、锁文件、目录结构、CI、部署配置、API 文档线索。
-3. 识别技术栈、包管理器、测试/lint/build 命令、API 文档位置、鉴权/权限/数据隔离入口。
-4. `scan --readonly` 只输出报告，不写文件。
-5. `init-rules` 生成或补全项目上下文、stack 规则、业务知识库基础模块。
-6. `refresh` 对比现有 `.agent`，只提出补充或过时信息。
-7. `new` 生成基础入口和目录。
-8. 调用 `skills-selection` 生成当前项目能力 allowlist。
+2. 列出项目根目录文件，识别 manifest、README、docs、CI、部署配置、API 文档线索。
+3. 按配置文件推断技术栈：
+   - `package.json`：Node 生态，解析 dependencies/devDependencies。
+   - `tsconfig.json`：TypeScript。
+   - `vite.config.*`：Vite，并结合依赖判断 React/Vue/Svelte 等。
+   - `next.config.*`：Next.js。
+   - `app.json`、`project.config.json`：微信小程序/Taro/uni-app 线索。
+   - `pom.xml`、`build.gradle`：Java。
+   - `requirements.txt`、`pyproject.toml`：Python。
+   - `go.mod`：Go。
+   - `Cargo.toml`：Rust。
+4. 读取 README 提取项目描述。
+5. 读取目录结构提取模块边界、API 层、鉴权、权限、数据隔离入口。
+6. 输出推断报告；`scan --readonly` 到此结束且不写文件。
+7. `init-rules` 生成或补全项目上下文、stack 规则、业务知识库基础模块。
+8. `refresh` 对比现有 `.agent`，只提出补充或过时信息。
+9. `new` 生成基础入口和目录。
+10. 调用 `skills-selection` 生成当前项目能力 allowlist。
 
 ## Output
 

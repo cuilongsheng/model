@@ -12,9 +12,10 @@
 按需：
 
 - `.agent/rules/stack.md`
+- `.agent/rules/git.md`，仅当 review 需要 git diff、PR 或分支上下文时
 - `.agent/context/business.md`
 - 相关 `.agent/context/modules/*`
-- `.agent/skills/git/SKILL.md`，仅当 review 需要 git diff、PR 或分支上下文时
+- `.agent/skills/git/SKILL.md`，仅当需要解释 git 状态、分支或 PR 流程时
 
 ## 输出格式
 

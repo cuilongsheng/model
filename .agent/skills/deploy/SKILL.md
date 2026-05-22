@@ -1,3 +1,9 @@
+---
+name: deploy
+description: Use for /deploy commands, deployment checks, deployment logs, rollback planning, environment issues, or production release troubleshooting.
+type: skill
+---
+
 # Deploy Skill
 
 ## Goal

@@ -12,9 +12,9 @@
 Codex 若没有项目级原生 slash command，也按本约定处理：
 
 - 用户输入 `/bootstrap ...`：读取 `.agent/commands/bootstrap.md`，再读取 `.agent/skills/bootstrap/SKILL.md`。
-- 用户输入 `/commit ...`：读取 `.agent/commands/commit.md`，再读取 `.agent/skills/git/SKILL.md`。
+- 用户输入 `/commit ...`：读取 `.agent/rules/git.md`、`.agent/commands/commit.md`，再读取 `.agent/skills/git/SKILL.md`。
 - 用户输入 `/deploy ...`：读取 `.agent/commands/deploy.md`，再读取 `.agent/skills/deploy/SKILL.md`。
-- 用户输入 `/pr ...`：读取 `.agent/commands/pr.md`，再读取 `.agent/skills/git/SKILL.md`。
+- 用户输入 `/pr ...`：读取 `.agent/rules/git.md`、`.agent/commands/pr.md`，再读取 `.agent/skills/git/SKILL.md`。
 
 ## Codex 约束
 

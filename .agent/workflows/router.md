@@ -88,7 +88,7 @@ Bootstrap 后必须调用 `.agent/skills/skills-selection/SKILL.md`，为当前�
 ## 条件加载
 
 - 编辑代码：读取 `.agent/rules/coding.md`。
-- 提交、推送、PR、分支：读取 `.agent/commands/commit.md` 或 `.agent/commands/pr.md`，再读取 `.agent/skills/git/SKILL.md`。
+- 提交、推送、PR、分支：读取 `.agent/rules/git.md`，再读取 `.agent/commands/commit.md` 或 `.agent/commands/pr.md`，最后读取 `.agent/skills/git/SKILL.md`。
 - 技术栈实现、测试、构建：读取 `.agent/rules/stack.md`。
 - 业务语义：读取 `.agent/context/business.md`。
 - 模块规则：读取相关 `.agent/context/modules/*`。
@@ -98,3 +98,12 @@ Bootstrap 后必须调用 `.agent/skills/skills-selection/SKILL.md`，为当前�
 - CI：读取 `.agent/skills/ci-debug/SKILL.md`。
 - 部署和日志：读取 `.agent/commands/deploy.md` 和 `.agent/skills/deploy/SKILL.md`。
 - 新项目能力选择：读取 `.agent/skills/skills-selection/SKILL.md`。
+
+## 模块路由
+
+业务模块映射由 `.agent/context/project.md` 的“模块索引”维护。Router 不维护大表。
+
+- 涉及鉴权/登录/会话：读取 `.agent/context/modules/auth.md`。
+- 涉及角色、菜单、按钮、接口权限：读取 `.agent/context/modules/permissions.md`。
+- 涉及租户、组织、机构、用户数据可见性：读取 `.agent/context/modules/data-isolation.md`。
+- 涉及具体业务模块：按 `context/project.md` 的模块索引读取对应 `context/modules/*`。

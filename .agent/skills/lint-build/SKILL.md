@@ -1,3 +1,9 @@
+---
+name: lint-build
+description: Use when lint, typecheck, build, code generation, or formatter-related validation is needed.
+type: skill
+---
+
 # Lint Build Skill
 
 ## Goal

@@ -12,6 +12,12 @@
 
 ## Required Skill
 
+先读取 Git 硬政策：
+
+```text
+.agent/rules/git.md
+```
+
 读取并执行：
 
 ```text
